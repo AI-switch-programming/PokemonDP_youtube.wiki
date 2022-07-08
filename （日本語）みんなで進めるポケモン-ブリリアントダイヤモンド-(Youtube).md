@@ -1,0 +1,1 @@
+ようこそPokemonDP_youtube wikiへ！
