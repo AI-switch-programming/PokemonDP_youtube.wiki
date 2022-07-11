@@ -19,13 +19,23 @@ Welcome to the PokemonDP_youtube wiki!
   - SSD:256GB
 
 ・キャプチャーボード
-- TerasLin HSV323
+- TereasLin HSV323
 
 ・ゲーム機
-- Switch 旧モデル
+- Nintendo Switch 旧モデル
 
 ## 仕組み
+プログラム：現在非公開
+使用している言語：`Python3.7`, `python3.8`
+pythonパッケージ:`joycontrol`, `joycontrol-pluguinloader`
+
 
 ## OBSの設定等
+FPS:30
+Encode:x264(CPU)
+
+
+
+
 
 
