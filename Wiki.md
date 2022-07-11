@@ -25,7 +25,7 @@
 ## 仕組み
 プログラム：現在非公開
 使用している言語：`Python3.7`, `python3.8`
-pythonパッケージ:`joycontrol`, `joycontrol-pluguinloader`
+pythonパッケージ:`joycontrol`, `joycontrol-pluginloader`
 
 
 ## OBSの設定等
