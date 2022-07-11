@@ -1,5 +1,3 @@
-Welcome to the PokemonDP_youtube wiki!
-
 ## 配信機材について
 - primary PC (Desktop)
   - OS:Ubuntu 20.04
