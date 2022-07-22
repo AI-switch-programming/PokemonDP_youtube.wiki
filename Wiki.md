@@ -22,15 +22,20 @@
 ・ゲーム機
 - Nintendo Switch(旧モデル)
 
+・ソフトウェア
+- OBS(Open Broadcaster Software®️)
+  - FPS:60
+  - Encode:NVENC(GPU)
+
 ## 仕組み
-プログラム：現在非公開
+（現在加筆中）
+
+## プログラム
+ソースコード：現在非公開
 使用している言語：`Python3.7`, `python3.8`
 主なpythonパッケージ:`joycontrol`, `joycontrol-pluginloader`, `opencv`
 
 
-## OBSの設定等
-FPS:60
-Encode:NVENC(GPU)
 
 
 
