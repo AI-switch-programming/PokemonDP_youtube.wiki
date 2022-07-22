@@ -1,3 +1,7 @@
+## 仕組み
+（現在加筆中）
+
+
 ## 配信機材について
 - primary PC (Desktop)
   - OS:Ubuntu 20.04
@@ -26,9 +30,6 @@
 - OBS(Open Broadcaster Software®️)
   - FPS:60
   - Encode:NVENC(GPU)
-
-## 仕組み
-（現在加筆中）
 
 ## プログラム
 ソースコード：現在非公開
