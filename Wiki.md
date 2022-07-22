@@ -1,12 +1,12 @@
 ## 配信機材について
 - primary PC (Desktop)
   - OS:Ubuntu 20.04
-  - CPU:Core i7-2600K
-  - GPU:GTX550Ti
-  - RAM:8GB
+  - CPU:Core i7-12700K
+  - GPU:RTX3060
+  - RAM:16GB
   - SSD:2TB
   - HDD:3TB
-  - Monitor: Dell 27'
+  - Monitor: Dell 27' + LG 22'
 
 - secondary PC (Laptop)
   - OS:Ubuntu 18.04
@@ -20,17 +20,19 @@
 - TereasLin HSV323
 
 ・ゲーム機
-- Nintendo Switch 旧モデル
+- Nintendo Switch(旧モデル)
 
 ## 仕組み
 プログラム：現在非公開
 使用している言語：`Python3.7`, `python3.8`
-pythonパッケージ:`joycontrol`, `joycontrol-pluginloader`
+主なpythonパッケージ:`joycontrol`, `joycontrol-pluginloader`, `opencv`
 
 
 ## OBSの設定等
-FPS:30
-Encode:x264(CPU)
+FPS:60
+Encode:NVENC(GPU)
+
+
 
 
 
