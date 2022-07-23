@@ -32,9 +32,9 @@
   - Encode:NVENC(GPU)
 
 ## プログラム
-ソースコード：現在非公開
-使用している言語：`Python3.7`, `python3.8`
-主なpythonパッケージ:`joycontrol`, `joycontrol-pluginloader`, `opencv`
+ソースコード：現在非公開  
+使用している言語：`Python3.7`, `python3.8`  
+主なpythonパッケージ:`joycontrol`, `joycontrol-pluginloader`, `opencv`  
 
 
 
