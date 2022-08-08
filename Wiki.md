@@ -21,7 +21,7 @@
   - SSD:256GB
 
 ・キャプチャーボード
-- TereasLin HSV323
+- TreasLin HSV323
 
 ・ゲーム機
 - Nintendo Switch(旧モデル)
