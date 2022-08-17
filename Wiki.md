@@ -28,17 +28,30 @@
 
 ・ソフトウェア
 - OBS(Open Broadcaster Software®️)
+  - 出力解像度:1920*1080
   - FPS:60
-  - Encode:NVENC(GPU)
+  - 縮小フィルター:ランチョス
+  - 出力-配信  
+    - Encode:NVIDIA NVENC H.264  
+    - レート制御:CBR  
+    - ビットレート:8000Kbps    
+    - プリセット:Max Quality  
+    - プロファイル:high  
+  - 録画  
+  - 詳細
+    - カラーフォーマット:NV12
+    - 色空間:709
+    - 色範囲:全部
 
 ## プログラム
 ソースコード：現在非公開  
 使用している言語：`Python3.7`, `python3.8`  
 主なpythonパッケージ:`joycontrol`, `joycontrol-pluginloader`, `opencv`  
 
+## Youtube Liveについて
+超低遅延モード：画質を犠牲にすることで
 
-
-
+## Q & A
 
 
 
