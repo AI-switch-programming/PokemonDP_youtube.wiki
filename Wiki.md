@@ -49,7 +49,7 @@
 主なpythonパッケージ:`joycontrol`, `joycontrol-pluginloader`, `opencv`  
 
 ## Youtube Liveについて
-超低遅延モード：画質を犠牲にすることで
+超低遅延モード：画質を犠牲にすることで配信の遅延(ラグ)を減らすことのできるモードです。
 
 ## Q & A
 
