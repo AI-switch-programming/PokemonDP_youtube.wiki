@@ -21,7 +21,7 @@
   - SSD:256GB
 
 ・キャプチャーボード
-- Mirabox HSV323 (Treas HSV323でも同じ)
+- Mirabox HSV323 (TreasLin HSV323でも同じ)
 
 ・ゲーム機
 - Nintendo Switch(旧モデル)
