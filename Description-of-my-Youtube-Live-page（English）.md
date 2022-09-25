@@ -50,7 +50,8 @@ https://github.com/AI-switch-programming/PokemonDP_youtube/wiki/%E7%89%B9%E6%AE%
 ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿   
 【Developing new functions, new idea, process, known bugs exc...】   
 https://github.com/AI-switch-programming/PokemonDP_youtube/issues    
-Please report Unknown bug, your request, new idea and new functions to Youtube Live chat. Comment me! Thank you.  
-【Subscribes】
+Please report Unknown bug, your request, new idea and new functions to Youtube Live chat. Comment me! Thank you.   
+
+【Subscribes】   
 2022.8.23: 50 people   
 2022.9.17: 100 people   
