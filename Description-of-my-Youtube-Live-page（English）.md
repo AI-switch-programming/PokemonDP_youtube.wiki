@@ -16,36 +16,36 @@ https://github.com/AI-switch-programming/PokemonDP_youtube/wiki/%E7%89%B9%E6%AE%
 
 ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿   
 【Explanation of my channel】   
-・私の好きなプログラミングとポケモンに興味を持っていただきたく、チャンネルを開設しました。最近では視覚障害をもった方のポケモンBDSPのプレイ方法についての記事を読み、もっと楽に楽しくプレイしていただけないかと、自動化の制作に励んでいます。   
-・質問や、こうした方が操作しやすいといったご意見やプログラムによる画像認識や、自動化などやってみたら面白いのではという案をお持ちの方はお気軽にチャット欄へお願いします。
-・ログをとってみなさんのメッセージを確認するので、なにかあれば書き込んでおいてください。   
+・I would like you love pokemon and programming as me, so I made this Youtube channel and systems. I recently read article that explains the method people who have blind plays Pokemon BDSP, I would like to help them to play more easily.   
+・Please let me know if you have some ideas. Please comment me by chat or comment my youtube movie.   
+・I can read your comments later, because I take a log of youtube live comments. I am happy to meet you!   
 
-【ルール】   
-・コマンドではない通常のコメントも入力していただいて大丈夫です。   
-・画面左上にRandom actionと書かれている場合は無言でコマンド入力していただいて大丈夫です。   
-・他の方が操作されている場合は替わりたい旨をコメントの上、操作してください。   
+【Rule】   
+・You can input any comments in chat except slander.   
+・right-upper texts shows your commands or random action. If it shows Random action you can input any commmands.      
+・If someone plays, please wait or commmets to change. Please keep the order.     
 
-【まだ捕まえてないポケモンのリスト（半自動更新）】   
-ゲーム内の図鑑情報を読み取り、データベース化し下記URLへ自動でアップロードしています。   
-[https://github.com/AI-switch-programm...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbG5NNHppeHZKWlRINHZrdEFYY05uQWZaRTZ5Z3xBQ3Jtc0tscGh1ajhncDMycjRzR0cxamwtb3dQTlcwN3lyRjNaLU1JQmd2T1NsdTZFLS1DRUowOEVqbG5qSnRMVnhWZjByN19GcWhEcHlrRUhKeVFfTlpwSGN4M1pfQm9fTkJtSm1mSUxaLTZWSmJhT0tldXdCZw&q=https%3A%2F%2Fgithub.com%2FAI-switch-programming%2FPokemonDP_youtube%2Ftree%2Fmain%2F%25E5%259B%25B3%25E9%2591%2591%25E7%2599%25BB%25E9%258C%25B2%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF&v=7MaF1DW1r2g)   
+【List of None-get Pokemon（semi-automatic update）】   
+AI constantly reads Pokédex info and make databese by special command, and automatically upload info to the below link. ○ means already get. None means not already get.   
+[Pokedex info](https://github.com/AI-switch-programming/PokemonDP_youtube/tree/main/%E5%9B%B3%E9%91%91%E7%99%BB%E9%8C%B2%E3%83%87%E3%83%BC%E3%82%BF)
 
-みなさんに操作していただき、図鑑が完成すれば、配信主はポケモン分類AIの作成をしたいと考えております。詳細は下記の【Q and A】のQ3をご覧ください。
-図鑑埋めの協力者または、AI作成協力者になりたい場合、チャット欄にてお知らせ下さい。   
+If everyone make complete Pokedex, I would like to make Pokemon classification AI.   
+If you would like to Collaborator of Pokedex or Collaborator of making AI, Please let me know by chat.   
 【Q and A】   
 [https://github.com/AI-switch-programm...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbnl0X1h0UWFwaVNxckVIUTdRU1M1OEkwRzFLd3xBQ3Jtc0traFFpMGU0UW5vb1JwRUx3X2RnTERFV0pIbGt2UVM2dmNwZUNHYkEtbGJRM1UtT2JSUTJMWXJ6SGpfRjVxS3A1NW5mb1dZWklwRnhyR2JVTVZEUElveHVZMDViZHQ5Z0FlZ0xldEo3LXpiTWlyUnRGNA&q=https%3A%2F%2Fgithub.com%2FAI-switch-programming%2FPokemonDP_youtube%2Fwiki%2FQ-and-A&v=7MaF1DW1r2g)   
 
 【History】   
-2022.7.21：ゲームスタート、ナエトル（マリメ２かえ）を最初のポケモンに選ぶ   
-2022.7.23：1つめのジムバッジをゲット   
-2022.8.4  ：2つめのジムバッジをゲット（「あーけーど」さん＋「sasami」さんの協力プレイ）   
-2022.8.16：3つめのジムバッジをゲット（「だるま」さん＋「なごや」さん）   
-2022.8.18：4つめのジムバッジをゲット（「ren flying」さん）   
-2022.8.23：5つめのジムバッジをゲット（「岩本アミーボ育成班」さん）   
-2022.8.24：6つめのジムバッジをゲット（「コスモスベリーズ」さん、「喜多成志」さん）   
-2022.8.24：7つめのジムバッジをゲット（「ラウ」さん）   
-2022.8.25：8つめのジムバッジをゲット（「コスモスベリーズ」さん）   
-2022.8.26：１回目殿堂入り（プレイ時間835:03）   
-2022.8.30：2回目殿堂入り   
+2022.7.21：Start Game、chose ナエトル（マリメ２かえ）as first pokemon
+2022.7.23：Get 1st gim budge   
+2022.8.4  ：Get 2nd gim budge（「あーけーど」さん＋「sasami」さん's combination）   
+2022.8.16：Get 3rd gim budge（「だるま」さん＋「なごや」さん）   
+2022.8.18：Get 4th gim budge（「ren flying」さん）   
+2022.8.23：Get 5th gim budge（「岩本アミーボ育成班」さん）   
+2022.8.24：Get 6th gim budge（「コスモスベリーズ」さん、「喜多成志」さん）   
+2022.8.24：Get 7th gim budge（「ラウ」さん）   
+2022.8.25：Get 8th gim budge（「コスモスベリーズ」さん）   
+2022.8.26：1st cleared（play time: 835:03 hours）   
+2022.8.30：2nd cleared    
 
 ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿   
 【Developing new functions, new idea, process, known bugs exc...】   
