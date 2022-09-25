@@ -1,4 +1,4 @@
-【Description】：
+【Description】：   
 Play Pokemon BDSP in youtube by input command in chat.   
 ※I permit comment for subscribers only, because some people interupt my channel by comments.     
 ※If you get shiny pokemon in this game, I will give you by exchange pokemon.(let me know)     
@@ -14,7 +14,7 @@ https://github.com/AI-switch-programming/PokemonDP_youtube/wiki/Normal-commands#
 https://github.com/AI-switch-programming/PokemonDP_youtube/wiki/%E7%89%B9%E6%AE%8A%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89   
 (「そらをとぶ」(=fly-to-town command)や「わざ名による攻撃」(=attack by name)）   
 
-＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿
+＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿   
 【Explanation of my channel】   
 ・私の好きなプログラミングとポケモンに興味を持っていただきたく、チャンネルを開設しました。最近では視覚障害をもった方のポケモンBDSPのプレイ方法についての記事を読み、もっと楽に楽しくプレイしていただけないかと、自動化の制作に励んでいます。   
 ・質問や、こうした方が操作しやすいといったご意見やプログラムによる画像認識や、自動化などやってみたら面白いのではという案をお持ちの方はお気軽にチャット欄へお願いします。
