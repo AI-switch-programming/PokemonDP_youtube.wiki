@@ -22,7 +22,7 @@ https://github.com/AI-switch-programming/PokemonDP_youtube/wiki/%E7%89%B9%E6%AE%
    
 【Rule】   
 ・You can input any comments in chat except slander.   
-・right-upper texts shows your commands or random action. If it shows Random action you can input any commmands.      
+・left-upper texts shows your commands or random action. If it shows Random action you can input any commmands.      
 ・If someone plays, please wait or commmets to change. Please keep the order.     
    
 【List of None-get Pokemon（semi-automatic update）】   
